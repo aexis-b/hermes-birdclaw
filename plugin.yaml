@@ -1,0 +1,5 @@
+manifest_version: 1
+name: hermes-birdclaw
+version: 0.1.0
+description: "Hermes-native local X bookmarks plugin — sync, index, search, and export bookmarks via birdclaw/bird."
+author: Brandon Webster
