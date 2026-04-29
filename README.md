@@ -31,7 +31,7 @@ Birdclaw already solved the local-first bookmark/data direction well. Hermes alr
 ## Install
 
 ```bash
-hermes plugins install bkwebster/hermes-birdclaw --enable
+hermes plugins install aexis-b/hermes-birdclaw --enable
 ```
 
 Or locally during development:

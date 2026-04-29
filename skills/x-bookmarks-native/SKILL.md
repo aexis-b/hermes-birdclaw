@@ -17,7 +17,7 @@ Use this when the user wants a Hermes-native workflow for X/Twitter bookmarks wi
 ## Install
 
 ```bash
-hermes plugins install bkwebster/hermes-birdclaw --enable
+hermes plugins install aexis-b/hermes-birdclaw --enable
 ```
 
 ## Verify
